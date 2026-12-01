@@ -376,7 +376,7 @@
       "short_code": "36ccfba066a94c1cab80d135fc6b2f9e"
     },
     "183832d92a151b3577fa7e252d8cdc274c68ebd263fd9f7154d064c5837b74b1": {
-      "status": "preparing",
+      "status": "smtp_accepted",
       "attempts": 1,
       "created_at": "2026-12-01T06:22:37.609099+00:00",
       "content_sha256": "fa74db98ebd7c8a432f5d0a40d6438fd76a193bd831c0c3e668d592fb91c9172",
