@@ -381,6 +381,11 @@
       "created_at": "2026-12-01T06:22:37.609099+00:00",
       "content_sha256": "fa74db98ebd7c8a432f5d0a40d6438fd76a193bd831c0c3e668d592fb91c9172",
       "retry_after": "2026-12-01T06:23:37.609099+00:00"
+    },
+    "9cc5a9fa3f2d0ca73c0f06278efe68507d0c6e3de859a360ea66e99e544c0ba8": {
+      "status": "routing",
+      "created_at": "2026-12-02T02:41:07.052148+00:00",
+      "fallback_started": false
     }
   }
 }
