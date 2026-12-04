@@ -414,6 +414,11 @@
       "content_sha256": "d0ea01fe7a98d97bb518f44bfa62668a490066c490bdd73f3de3c0bd4f8e36ac",
       "retry_after": "2026-12-03T13:17:22.510344+00:00",
       "short_code": "0a93c0fa5c8047c7aa4616a73d17a7a1"
+    },
+    "9e381193848bf7046b06c78a9e468e375590242d25e0e281842a0313271ca6ec": {
+      "status": "routing",
+      "created_at": "2026-12-04T10:43:47.712557+00:00",
+      "fallback_started": false
     }
   }
 }
