@@ -461,11 +461,12 @@
       "fallback_started": false
     },
     "a2d86bd0e0d0d7950ec3b21b15cece19b84ffa343b251a4f132d891d10f766ce": {
-      "status": "preparing",
+      "status": "accepted",
       "attempts": 1,
       "created_at": "2026-12-07T23:50:54.969883+00:00",
       "content_sha256": "e234ecaa87428c01cb08efccde470feda14dc65e46ec38f322181f896dec084d",
-      "retry_after": "2026-12-07T23:51:54.969883+00:00"
+      "retry_after": "2026-12-07T23:51:54.969883+00:00",
+      "short_code": "6447ccb95df948e09529b49dcb39c107"
     }
   }
 }
