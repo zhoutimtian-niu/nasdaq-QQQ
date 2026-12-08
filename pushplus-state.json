@@ -469,7 +469,7 @@
       "short_code": "6447ccb95df948e09529b49dcb39c107"
     },
     "6960df7efb8e124908036848565596e7be823b18966e03186364fe76c9ec39e2": {
-      "status": "preparing",
+      "status": "smtp_accepted",
       "attempts": 1,
       "created_at": "2026-12-08T00:01:54.118511+00:00",
       "content_sha256": "99031e9f9c80b525433f6468149ae3f041ff2f9cf5d0ffcbc8253c786e3b1ea3",
