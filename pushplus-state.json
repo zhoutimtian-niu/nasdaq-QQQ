@@ -487,6 +487,13 @@
       "content_sha256": "d3423bbc20190722faa5384afad9c4231958492e1c1f21bcade05f292c8d8f71",
       "retry_after": "2026-12-08T22:27:24.058999+00:00",
       "short_code": "6245dd299e1b47c6ad74efdf185657f1"
+    },
+    "04679c33c7d77b9dd0e70c815c518f6d70b3293076538371bf4232ed0f78aad0": {
+      "status": "preparing",
+      "attempts": 1,
+      "created_at": "2026-12-08T22:36:27.139148+00:00",
+      "content_sha256": "8082d37b09534d580a2e94b5e18edfc6c830474207fbade8a47d6334d6207e06",
+      "retry_after": "2026-12-08T22:37:27.139148+00:00"
     }
   }
 }
