@@ -554,6 +554,11 @@
       "created_at": "2026-12-12T09:51:04.909118+00:00",
       "content_sha256": "2e57f997f607e1a52aa2b64c70ee7df867efa56c95b1b92de05c448480d12349",
       "retry_after": "2026-12-12T09:52:04.909118+00:00"
+    },
+    "bdb38583aafea33001b9f4c13869af7337c58fdbfd9c64d2110541b62b933dc4": {
+      "status": "routing",
+      "created_at": "2026-12-15T05:43:24.274996+00:00",
+      "fallback_started": false
     }
   }
 }
