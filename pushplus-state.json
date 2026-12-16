@@ -589,7 +589,7 @@
       "short_code": "5eb173b42d354c7e97d3c7a781349308"
     },
     "5549e0ebdc4777a2eac5c5187d293ecd87f90d64b9548cb87b5b150c3aa3e2d5": {
-      "status": "preparing",
+      "status": "smtp_accepted",
       "attempts": 1,
       "created_at": "2026-12-16T20:24:34.386429+00:00",
       "content_sha256": "78f16e783c237b9b3f6b292f76956e5966d988c527178bd124d9be911e6d8b25",
