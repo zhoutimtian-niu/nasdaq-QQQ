@@ -599,6 +599,13 @@
       "status": "routing",
       "created_at": "2026-12-16T21:46:33.800632+00:00",
       "fallback_started": false
+    },
+    "553abeac128730006a05cc0d52cdac749ec6cdbaf505db21092672347fe16acd": {
+      "status": "preparing",
+      "attempts": 1,
+      "created_at": "2026-12-16T21:46:35.070079+00:00",
+      "content_sha256": "61f0c87b8e21e7c9016d637f4b40962b3640a8dc7162bef46677c29609575b6e",
+      "retry_after": "2026-12-16T21:47:35.070079+00:00"
     }
   }
 }
