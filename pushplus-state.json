@@ -721,7 +721,7 @@
       "fallback_started": false
     },
     "ecd3b926a87fc8a69245213e8fa08408a61d2cda88e27b90257da69b1768c9ca": {
-      "status": "accepted",
+      "status": "accepted_unverified",
       "attempts": 1,
       "created_at": "2026-12-24T21:37:04.106459+00:00",
       "content_sha256": "3e33b18114458331862fe8ee830837f32df890f9a975428e02fb2230b3a25e6b",
