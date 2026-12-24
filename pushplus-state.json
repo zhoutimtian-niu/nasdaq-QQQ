@@ -698,7 +698,7 @@
     "831e7bb340f96f439dd34be69fca70429eb5822d3c1f67c7daf377179d12e6eb": {
       "status": "routing",
       "created_at": "2026-12-24T08:54:53.375309+00:00",
-      "fallback_started": false
+      "fallback_started": true
     },
     "7aeba772a974a1146312135c647056bd6963c552613d40f7ffd763ff86539181": {
       "status": "accepted_unverified",
