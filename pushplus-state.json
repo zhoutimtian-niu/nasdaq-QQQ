@@ -701,11 +701,12 @@
       "fallback_started": false
     },
     "7aeba772a974a1146312135c647056bd6963c552613d40f7ffd763ff86539181": {
-      "status": "preparing",
+      "status": "accepted",
       "attempts": 1,
       "created_at": "2026-12-24T08:54:54.966862+00:00",
       "content_sha256": "942a8be4006dd5c4c297a1cfe537126924f06284476179d1272dbd0b2310a613",
-      "retry_after": "2026-12-24T08:55:54.966862+00:00"
+      "retry_after": "2026-12-24T08:55:54.966862+00:00",
+      "short_code": "51e3856b2db94720acb2d6156a0ea56e"
     }
   }
 }
